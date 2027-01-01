@@ -37,7 +37,7 @@ def rows_for(count):
         width = max(plan) * HEX
         height = 1 + 0.75 * (len(plan) - 1)
         shrink = sum(b < a for a, b in zip(plan, plan[1:]))
-        return abs(math.log(width / height / SHAPE)) + 0.3 * shrink, plan
+        return abs(math.log(width / height / SHAPE)) + 0.2 * shrink, plan
 
     return min(plans(count, None), key=score)
 
@@ -70,6 +70,24 @@ def honeycomb(images):
     return sheet.crop(sheet.getbbox())
 
 
+def grid(images, per_row=5):
+    """形がばらばらのバッジは、かみ合わせずに横に並べる。"""
+    gap = GAP * 3
+    count = math.ceil(len(images) / per_row)
+    width = min(len(images), per_row) * (CELL + gap) - gap
+    sheet = Image.new("RGBA", (width, count * (CELL + gap) - gap))
+    for r in range(count):
+        row = images[r * per_row : (r + 1) * per_row]
+        left = (width - (len(row) * (CELL + gap) - gap)) // 2
+        for i, image in enumerate(row):
+            scale = CELL / max(image.size)
+            size = (round(image.width * scale), round(image.height * scale))
+            x = left + i * (CELL + gap) + (CELL - size[0]) // 2
+            y = r * (CELL + gap) + (CELL - size[1]) // 2
+            sheet.alpha_composite(image.resize(size, Image.LANCZOS), (x, y))
+    return sheet.crop(sheet.getbbox())
+
+
 def main():
     certs = json.loads(CERTS.read_text(encoding="utf-8"))
     groups, _ = split_certs(certs, dt.datetime.now(JST).date().isoformat())
@@ -79,7 +97,8 @@ def main():
         if not targets:
             path.unlink(missing_ok=True)
             continue
-        sheet = honeycomb([load(c) for c in targets])
+        layout = grid if group == "Claude認定" else honeycomb
+        sheet = layout([load(c) for c in targets])
         sheet.save(path, optimize=True)
         print(f"{name}: {len(targets)}個 {sheet.width}x{sheet.height}")
 
