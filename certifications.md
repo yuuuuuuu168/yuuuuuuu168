@@ -53,6 +53,14 @@
 | <img src="https://images.credly.com/size/128x128/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob" width="64" height="64" alt="HashiCorp Certified: Terraform Associate (003)"> | HashiCorp Certified: Terraform Associate (003) |
 |  | OCI Architect Associate |
 
+## スライド用のバッジ画像
+
+有効な資格だけを並べた、背景が透明のPNGです。
+
+- [AWS認定](assets/badges-aws.png)
+- [AWSマイクロクレデンシャル](assets/badges-aws-micro.png)
+- [Claude認定](assets/badges-claude.png)
+
 ## 有効期限が切れた資格
 
 - AWS Certified: SAP on AWS – Specialty

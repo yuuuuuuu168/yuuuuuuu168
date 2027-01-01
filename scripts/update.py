@@ -291,6 +291,17 @@ def render(talks, articles, certs, today):
     )
 
     sections = [f"## {g}（{len(cs)}）\n\n{cert_rows(cs)}" for g, cs in groups.items()]
+    slides = [
+        f"- [{label}](assets/{name})"
+        for label, name in (
+            ("AWS認定", "badges-aws.png"),
+            ("AWSマイクロクレデンシャル", "badges-aws-micro.png"),
+            ("Claude認定", "badges-claude.png"),
+        )
+        if groups.get(label)
+    ]
+    if slides:
+        sections.append("## スライド用のバッジ画像\n\n有効な資格だけを並べた、背景が透明のPNGです。\n\n" + "\n".join(slides))
     if expired:
         sections.append("## 有効期限が切れた資格\n\n" + "\n".join(f"- {esc(c['name'])}" for c in expired))
     (ROOT / "certifications.md").write_text(
