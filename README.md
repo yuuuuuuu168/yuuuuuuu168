@@ -68,28 +68,28 @@ EKSの運用、CloudWatchの監視設計、DevOpsツールをよく触ってい�
 
 <!-- certs-aws:start -->
 <p align="center">
-  <img src="https://images.credly.com/size/240x240/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" width="120" height="120" alt="AWS Certified Generative AI Developer - Professional">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png" width="120" height="120" alt="AWS Certified Security – Specialty">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob" width="120" height="120" alt="AWS Certified CloudOps Engineer – Associate">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png" width="120" height="120" alt="AWS Certified Machine Learning Engineer – Associate">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="120" height="120" alt="AWS Certified AI Practitioner">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/e5c85d7f-4e50-431e-b5af-fa9d9b0596e7/image.png" width="120" height="120" alt="AWS Certified Data Engineer – Associate">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/4d08274f-64c1-495e-986b-3143f51b1371/image.png" width="120" height="120" alt="AWS Certified Advanced Networking – Specialty">&nbsp;
   <img src="https://images.credly.com/size/240x240/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="120" height="120" alt="AWS Certified Cloud Practitioner">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png" width="120" height="120" alt="AWS Certified DevOps Engineer – Professional">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="120" height="120" alt="AWS Certified Solutions Architect – Professional">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="120" height="120" alt="AWS Certified Developer – Associate">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="120" height="120" alt="AWS Certified AI Practitioner">&nbsp;
   <img src="https://images.credly.com/size/240x240/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="120" height="120" alt="AWS Certified Solutions Architect – Associate">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="120" height="120" alt="AWS Certified Developer – Associate">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob" width="120" height="120" alt="AWS Certified CloudOps Engineer – Associate">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/e5c85d7f-4e50-431e-b5af-fa9d9b0596e7/image.png" width="120" height="120" alt="AWS Certified Data Engineer – Associate">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png" width="120" height="120" alt="AWS Certified Machine Learning Engineer – Associate">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png" width="120" height="120" alt="AWS Certified Security – Specialty">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/4d08274f-64c1-495e-986b-3143f51b1371/image.png" width="120" height="120" alt="AWS Certified Advanced Networking – Specialty">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png" width="120" height="120" alt="AWS Certified DevOps Engineer – Professional">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" width="120" height="120" alt="AWS Certified Generative AI Developer - Professional">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="120" height="120" alt="AWS Certified Solutions Architect – Professional">&nbsp;
 </p>
 <!-- certs-aws:end -->
 
 <!-- certs-claude:start -->
 <p align="center">
-  <img src="https://images.credly.com/size/240x240/images/85a28eb6-654c-4b2a-8940-e4b2ce807ff8/blob" width="120" height="120" alt="Claude Certified Developer - Professional">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/f2040db3-3904-4240-8966-e87b1510bea0/blob" width="120" height="120" alt="Claude Certified Architect - Foundations">&nbsp;
-  <img src="https://images.credly.com/size/240x240/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/blob" width="120" height="120" alt="Claude Certified Architect - Professional">&nbsp;
   <img src="https://images.credly.com/size/240x240/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob" width="120" height="120" alt="Claude Certified Associate - Foundations">&nbsp;
   <img src="https://images.credly.com/size/240x240/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" width="120" height="120" alt="Claude Certified Developer - Foundations">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/f2040db3-3904-4240-8966-e87b1510bea0/blob" width="120" height="120" alt="Claude Certified Architect - Foundations">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/85a28eb6-654c-4b2a-8940-e4b2ce807ff8/blob" width="120" height="120" alt="Claude Certified Developer - Professional">&nbsp;
+  <img src="https://images.credly.com/size/240x240/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/blob" width="120" height="120" alt="Claude Certified Architect - Professional">&nbsp;
 </p>
 <!-- certs-claude:end -->
 

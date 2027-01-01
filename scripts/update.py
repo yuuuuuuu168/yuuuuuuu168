@@ -140,6 +140,34 @@ def cert_group(name):
     return "そのほか"
 
 
+# 同じレベルの中での並び（やさしい順）。好みで入れ替えてよい。ここにない資格は、そのレベルの最後に並ぶ
+DIFFICULTY = [
+    "Cloud Practitioner", "AI Practitioner",
+    "Solutions Architect", "Developer – Associate", "CloudOps Engineer", "Data Engineer", "Machine Learning Engineer",
+    "Security – Specialty", "Advanced Networking",
+    "DevOps Engineer", "Generative AI Developer",
+    "Claude Certified Associate", "Claude Certified Developer", "Claude Certified Architect",
+    "Terraform Associate", "OCI Architect",
+    "Kubernetes Application Developer", "Kubernetes Administrator", "Kubernetes Security Specialist",
+]
+
+
+def difficulty(cert):
+    """やさしい順に並べるためのキー。まず公式のレベル、次に DIFFICULTY の順で比べる。"""
+    name = cert["name"]
+    if "Practitioner" in name or "Fundamentals" in name:
+        level = 0
+    elif "Professional" in name:
+        level = 3
+    elif "Associate" in name or "Foundations" in name:
+        level = 1
+    else:
+        level = 2  # Specialty など
+    if name.endswith("Solutions Architect – Professional"):
+        return level, len(DIFFICULTY) - 1  # Professional の中では最後に置く
+    return level, next((i for i, k in enumerate(DIFFICULTY) if k in name), len(DIFFICULTY))
+
+
 def split_certs(certs, today):
     """有効な資格をグループ別に、期限切れの資格を一覧で返す。"""
     groups = {g: [] for g in ("AWS認定", "AWSマイクロクレデンシャル", "Claude認定", "そのほか")}
@@ -150,7 +178,7 @@ def split_certs(certs, today):
             expired.append(c)
         else:
             groups[cert_group(c["name"])].append(c)
-    return {g: cs for g, cs in groups.items() if cs}, expired
+    return {g: sorted(cs, key=difficulty) for g, cs in groups.items() if cs}, expired
 
 
 def badge(cert, size):
@@ -266,7 +294,7 @@ def render(talks, articles, certs, today):
     if expired:
         sections.append("## 有効期限が切れた資格\n\n" + "\n".join(f"- {esc(c['name'])}" for c in expired))
     (ROOT / "certifications.md").write_text(
-        f"{note}# 資格一覧\n\n" + "\n\n".join(sections) + "\n\n[← トップに戻る](README.md)\n",
+        f"{note}# 資格一覧\n\n種類ごとに、やさしいものから順に並べています（マイクロクレデンシャルを除く）。\n\n" + "\n\n".join(sections) + "\n\n[← トップに戻る](README.md)\n",
         encoding="utf-8",
     )
 
