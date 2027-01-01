@@ -11,7 +11,7 @@ EKSの運用、CloudWatchの監視設計、DevOpsツールをよく触ってい�
 - AWS Community Builder（DevTools）
 - [JAWS-UG コンテナ支部](https://jawsug-container.connpass.com/) 運営メンバー
 - [JAWS-UG CWE支部（Chicken Wing Eating、非公式）](https://jawsug-cwe.connpass.com/) 運営メンバー
-- 2024-2025 Japan AWS All Certifications Engineers
+- 2024-2026 Japan AWS All Certifications Engineers
 - AWS認定 全冠
 
 ## <img src="assets/icon-talks.svg" width="30" height="30" align="top" alt=""> 最近の登壇
