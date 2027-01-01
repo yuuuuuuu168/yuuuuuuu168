@@ -99,20 +99,29 @@ def check_count(name, old, new):
     return new
 
 
-def parse_certs(data):
+def parse_certs(data, today):
+    """新しい順に並べ、同名は新しい方だけ残す。取得日と期限は公開しないので保存しない。"""
     if data.get("metadata", {}).get("total_pages", 1) > 1:
         raise ValueError("Credly の結果が複数ページに分かれている")
-    return [
-        {
-            "name": b["badge_template"]["name"].strip(),
-            "issued": b["issued_at_date"],
-            "expires": b["expires_at_date"] or "",
-            "image": b["badge_template"].get("image_url") or "",
-            "source": "credly",
-        }
-        for b in data["data"]
-        if b.get("public", True) and b["state"] == "accepted"
-    ]
+    badges = [b for b in data["data"] if b.get("public", True) and b["state"] == "accepted"]
+    certs = {}
+    for b in sorted(badges, key=lambda b: b["issued_at_date"], reverse=True):
+        name = b["badge_template"]["name"].strip()
+        if "Early Adopter" in name:  # 早期受験の記念バッジは資格に数えない
+            continue
+        certs.setdefault(
+            name,
+            {
+                "name": name,
+                "active": not b["expires_at_date"] or b["expires_at_date"] >= today,
+                "image": b["badge_template"].get("image_url") or "",
+                "source": "credly",
+            },
+        )
+    # SysOps Administrator は CloudOps Engineer に改称されたので二重に数えない
+    if any("CloudOps Engineer" in n for n in certs):
+        certs = {n: c for n, c in certs.items() if "SysOps Administrator" not in n}
+    return list(certs.values())
 
 
 def merge_certs(old, new):
@@ -132,18 +141,12 @@ def cert_group(name):
 
 
 def split_certs(certs, today):
-    """有効な資格をグループ別に、期限切れの資格を一覧で返す。同名は新しい方だけ残す。"""
-    latest = {}
-    for c in sorted(certs, key=lambda c: c["issued"]):
-        if "Early Adopter" not in c["name"]:  # 早期受験の記念バッジは資格に数えない
-            latest[c["name"]] = c
-    # SysOps Administrator は CloudOps Engineer に改称されたので二重に数えない
-    if any("CloudOps Engineer" in n for n in latest):
-        latest = {n: c for n, c in latest.items() if "SysOps Administrator" not in n}
+    """有効な資格をグループ別に、期限切れの資格を一覧で返す。"""
     groups = {g: [] for g in ("AWS認定", "AWSマイクロクレデンシャル", "Claude認定", "そのほか")}
     expired = []
-    for c in sorted(latest.values(), key=lambda c: c["issued"], reverse=True):
-        if c["expires"] and c["expires"] < today:
+    for c in certs:
+        # expires は手で足した資格にだけある
+        if not c.get("active", True) or c.get("expires", today) < today:
             expired.append(c)
         else:
             groups[cert_group(c["name"])].append(c)
@@ -163,13 +166,9 @@ def badge_wall(certs, size):
     return '<p align="center">\n' + "\n".join(f"  {badge(c, size)}&nbsp;" for c in certs if c.get("image")) + "\n</p>"
 
 
-def cert_rows(certs, images=True):
-    if not images:  # 期限切れの資格にはバッジを出さない
-        rows = ["| 取得日 | 資格 |", "|---|---|"]
-        return "\n".join(rows + [f"| {day(c['issued'])} | {esc(c['name'])} |" for c in certs])
-    rows = ["| | 資格 | 取得日 |", "|:---:|---|---|"]
-    rows += [f"| {badge(c, 64)} | {esc(c['name'])} | {day(c['issued'])} |" for c in certs]
-    return "\n".join(rows)
+def cert_rows(certs):
+    rows = ["| | 資格 |", "|:---:|---|"]
+    return "\n".join(rows + [f"| {badge(c, 64)} | {esc(c['name'])} |" for c in certs])
 
 
 def banner(talks, articles, groups):
@@ -265,7 +264,7 @@ def render(talks, articles, certs, today):
 
     sections = [f"## {g}（{len(cs)}）\n\n{cert_rows(cs)}" for g, cs in groups.items()]
     if expired:
-        sections.append(f"## 有効期限が切れた資格\n\n{cert_rows(expired, images=False)}")
+        sections.append("## 有効期限が切れた資格\n\n" + "\n".join(f"- {esc(c['name'])}" for c in expired))
     (ROOT / "certifications.md").write_text(
         f"{note}# 資格一覧\n\n" + "\n\n".join(sections) + "\n\n[← トップに戻る](README.md)\n",
         encoding="utf-8",
@@ -280,6 +279,7 @@ def main():
     talks = json.loads(TALKS.read_text(encoding="utf-8"))
     articles = json.loads(ARTICLES.read_text(encoding="utf-8"))
     certs = json.loads(CERTS.read_text(encoding="utf-8"))
+    today = dt.datetime.now(JST).date().isoformat()
     failed = []
     if "--offline" not in sys.argv:
         try:
@@ -295,7 +295,7 @@ def main():
         if credly:
             try:
                 base = credly.split("/badges")[0]
-                certs = merge_certs(certs, parse_certs(json.loads(get(f"{base}/badges.json"))))
+                certs = merge_certs(certs, parse_certs(json.loads(get(f"{base}/badges.json")), today))
             except Exception as e:
                 failed.append(f"Credly: {e}")
         else:
@@ -306,7 +306,7 @@ def main():
         path.write_text(
             json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
-    render(talks, articles, certs, dt.datetime.now(JST).date().isoformat())
+    render(talks, articles, certs, today)
     print(f"登壇 {len(talks)}件、記事 {len(articles)}件、資格 {len(certs)}件")
     for message in failed:
         print(f"::error::取得に失敗したため前回のデータを使いました。{message}")
