@@ -1,0 +1,40 @@
+name: 実績ページの更新
+
+on:
+  schedule:
+    # 毎月1日 9:17（日本時間）。毎時0分は混み合うのでずらしている
+    - cron: "17 9 1 * *"
+      timezone: "Asia/Tokyo"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: 登壇・記事・資格を取得して書き換える
+        id: update
+        env:
+          # 任意。設定しなくても動く（公開記事だけを読むため）
+          QIITA_TOKEN: ${{ secrets.QIITA_TOKEN }}
+          # Credly のプロフィールURL。未設定なら資格だけ更新しない
+          CREDLY_URL: ${{ secrets.CREDLY_URL }}
+        run: python3 scripts/update.py
+      - name: コミットする
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md talks.md articles.md certifications.md data assets/banner.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "実績を自動更新"
+          git push
+      - name: 取得に失敗していたら失敗として通知する
+        if: steps.update.outputs.failed == 'true'
+        run: exit 1

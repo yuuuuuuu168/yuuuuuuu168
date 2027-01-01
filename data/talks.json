@@ -1,0 +1,79 @@
+[
+  {
+    "date": "2026-12-31",
+    "title": "2026年 AWSサービス 卒業のご挨拶",
+    "url": "https://speakerdeck.com/yuuuuuuu168/2026-aws-serviceend",
+    "event": "JAWS-UG東京 大晦日の裏番組 〜紅白LT合戦〜",
+    "event_url": "https://jawsug.connpass.com/event/413145/"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "英語が話せないのに re:Invent のクローズドセッションで感じたこと",
+    "url": "https://speakerdeck.com/yuuuuuuu168/reinvent-closed-session-lt",
+    "event": "Growth Builders Hub #2 超re:Cap LT大会 AWS・Microsoft！",
+    "event_url": "https://trainocate.connpass.com/event/411406/"
+  },
+  {
+    "date": "2026-10-18",
+    "title": "初海外で注意すべきこと12選！！！安全快適なre:invent生活にするために",
+    "url": "https://speakerdeck.com/yuuuuuuu168/hatsukaigai-de-chuui-subeki-koto-12-sen-anzen-kaitekina-re-invent-seikatsu-ni-suru-tame-ni",
+    "event": "JAWS-UG彩の国埼玉支部 #12 AWS re:Invent 2026準備回",
+    "event_url": "https://jawsug-sainokuni-saitama.connpass.com/event/404367/"
+  },
+  {
+    "date": "2026-07-17",
+    "title": "ライバル製品のAmazon Forecastを横目で見ていた話",
+    "url": "https://speakerdeck.com/yuuuuuuu168/raibaruzhi-pin-noamazon-forecastwoheng-mu-dejian-teitahua",
+    "event": "JAWS-UG横浜 #102 AWSサ終供養LT会",
+    "event_url": "https://jawsug-yokohama.connpass.com/event/397635/"
+  },
+  {
+    "date": "2026-07-16",
+    "title": "re:Invent2025で英語に苦戦したのでテクノロジーで解決しようとしている話",
+    "url": "https://speakerdeck.com/yuuuuuuu168/re-invent2025deying-yu-niku-zhan-sitanodetekunorozidejie-jue-siyoutositeiruhua",
+    "event": "AWS新オフィスでやっていき宣言LT会！【現地・オンライン開催】",
+    "event_url": "https://jawsug.connpass.com/event/396250/"
+  },
+  {
+    "date": "2026-04-16",
+    "title": "エンジニアがエンジニアとして生きていくために考えていること",
+    "url": "https://speakerdeck.com/yuuuuuuu168/enziniagaenziniatosite-sheng-kiteikutamenikao-eteirukoto",
+    "event": "キャリアLT会 #1",
+    "event_url": "https://career-lt.connpass.com/event/388238/"
+  },
+  {
+    "date": "2026-02-20",
+    "title": "そのコンテナイメージ信用できますか？AWS Signerを用いた安心なコンテナデプロイ",
+    "url": "https://speakerdeck.com/yuuuuuuu168/lt2-sonokontenaimezixin-yong-dekimasuka-aws-signerwoyong-itaan-xin-nakontenadepuroi",
+    "event": "JAWS-UGコンテナ支部 #28 Fargate: Origins",
+    "event_url": "https://jawsug-container.connpass.com/event/382896/"
+  },
+  {
+    "date": "2026-02-18",
+    "title": "今年はre:Invent行かせてあげないよと言われたけれども行けることに期待しているのでやるべきこと",
+    "url": "https://speakerdeck.com/yuuuuuuu168/jin-nian-hare-inventxing-kaseteagenaiyotoyan-waretakeredomoxing-kerukotoniqi-dai-siteirunodeyarubekikoto",
+    "event": "JAWS-UG初心者支部#76 決意表明LT会",
+    "event_url": "https://jawsug-bgnr.connpass.com/event/381728/"
+  },
+  {
+    "date": "2025-08-28",
+    "title": "Terraform ProviderとしてAWSCC Providerも使っていこうぜ！",
+    "url": "https://speakerdeck.com/yuuuuuuu168/terraform-providertositeawscc-providermoshi-tuteikouze",
+    "event": "JAWS-UG東京 ランチタイムLT会 #26",
+    "event_url": "https://jawsug.connpass.com/event/362797/"
+  },
+  {
+    "date": "2025-08-25",
+    "title": "KiroでGameDay開催してみよう(準備編)",
+    "url": "https://speakerdeck.com/yuuuuuuu168/kirodegamedaykai-cui-sitemiyou-zhun-bei-bian",
+    "event": "JAWS-UG 彩の国埼玉支部 #3",
+    "event_url": "https://jawsug-sainokuni-saitama.connpass.com/event/364133/"
+  },
+  {
+    "date": "2025-07-21",
+    "title": "今日から使えるTerraform 〜初心者向けIaC実践ガイド〜",
+    "url": "https://speakerdeck.com/yuuuuuuu168/jaws-ugchu-xin-zhe-zhi-bu-66-terraform",
+    "event": "JAWS-UG初心者支部#66 hands-on",
+    "event_url": "https://jawsug-bgnr.connpass.com/event/360104/"
+  }
+]

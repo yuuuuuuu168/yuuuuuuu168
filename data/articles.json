@@ -1,0 +1,488 @@
+[
+  {
+    "date": "2026-12-06",
+    "title": "Rokid Glasses×AWS re:Invent 2026の使い心地はいかに...",
+    "url": "https://qiita.com/ec2_on_aws/items/141a7b5fdf496315d57b",
+    "tags": [
+      "AWS",
+      "reinvent",
+      "スマートグラス",
+      "Rokid",
+      "RokidGlasses"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "AWS re:Invent参戦のために海外行ってみたら今年は思ったほどではなかった件",
+    "url": "https://qiita.com/ec2_on_aws/items/15802ec8383398cf58e1",
+    "tags": [
+      "AWS",
+      "reinvent",
+      "ラスベガス"
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "title": "Security AgentのPRレビューを使い倒したら月250回で止まったので、有料版の費用も試算してみた",
+    "url": "https://qiita.com/ec2_on_aws/items/73f1c70739e03aca2ff9",
+    "tags": [
+      "AWS",
+      "SecurityAgent",
+      "Continuum",
+      "Security",
+      "コードレビュー"
+    ]
+  },
+  {
+    "date": "2026-09-06",
+    "title": "いざAWS re:Inventへ！！！実体験から学ぶ最適な持ち物選び",
+    "url": "https://qiita.com/ec2_on_aws/items/8d863c441b396592f5d8",
+    "tags": [
+      "AWS",
+      "reinvent",
+      "tips",
+      "ラスベガス",
+      "海外出張"
+    ]
+  },
+  {
+    "date": "2026-07-25",
+    "title": "Rokid Glassesに自作アプリを実機投入してみたら開発用ケーブルは要らなかった件",
+    "url": "https://qiita.com/ec2_on_aws/items/ba166c19ef07b25f25f6",
+    "tags": [
+      "スマートグラス",
+      "ウェアラブル",
+      "JavaScript",
+      "Rokid",
+      "RokidGlasses"
+    ]
+  },
+  {
+    "date": "2026-07-23",
+    "title": "TerraformでCloudWatchアラームをSlack通知してみよう！",
+    "url": "https://qiita.com/ec2_on_aws/items/0a4820316bb997da27ca",
+    "tags": [
+      "AWS",
+      "Terraform",
+      "CloudWatch",
+      "Slack",
+      "AWSChatbot"
+    ]
+  },
+  {
+    "date": "2026-06-29",
+    "title": "VPC Lattice、コンテナだけじゃなくてVPCの設計悩みを丸っと解決してくれるやつだった！！",
+    "url": "https://qiita.com/ec2_on_aws/items/e9843968dee658d83d2b",
+    "tags": [
+      "AWS",
+      "VPCLattice"
+    ]
+  },
+  {
+    "date": "2026-05-02",
+    "title": "新機能！！ EKS の One-click cluster access、ボタンの裏で何してる？ - kubectl-connect スクリプトを覗いてみた",
+    "url": "https://qiita.com/ec2_on_aws/items/d898b0b53c38f955baa2",
+    "tags": [
+      "AWS",
+      "CloudShell",
+      "kubectl",
+      "eks"
+    ]
+  },
+  {
+    "date": "2026-04-14",
+    "title": "おい！Kiro CLIがWSLなくてもインストールできるって言ってるのに\"bash\"いるみたいな書き方になっとるやないか！",
+    "url": "https://qiita.com/ec2_on_aws/items/3d995e662c28e0e0d688",
+    "tags": [
+      "Windows",
+      "AWS",
+      "Kiro",
+      "KiroCLI"
+    ]
+  },
+  {
+    "date": "2026-04-08",
+    "title": "S3 Files、CloudShellからマウントして\"terraform init\"に使えるようにしてみたけど、、、、",
+    "url": "https://qiita.com/ec2_on_aws/items/f0650473a75d3d109d91",
+    "tags": [
+      "AWS",
+      "Terraform",
+      "CloudShell",
+      "S3files"
+    ]
+  },
+  {
+    "date": "2026-03-21",
+    "title": "「Lang何何」多すぎて頭こんがらがったので整理してみた",
+    "url": "https://qiita.com/ec2_on_aws/items/410f081e1bb8e2ac1d0e",
+    "tags": [
+      "生成AI"
+    ]
+  },
+  {
+    "date": "2026-02-28",
+    "title": "コンテナイメージ署名検証だけじゃない！Kyvernoの機能を整理してみよう",
+    "url": "https://qiita.com/ec2_on_aws/items/f2b62000518bafc99d89",
+    "tags": [
+      "kubernetes",
+      "kyverno"
+    ]
+  },
+  {
+    "date": "2026-01-27",
+    "title": "CloudWatch Logsのデータ保護ポリシーを試してみる",
+    "url": "https://qiita.com/ec2_on_aws/items/5de5e02cf31ef756a83e",
+    "tags": [
+      "AWS",
+      "CloudWatch-Logs"
+    ]
+  },
+  {
+    "date": "2026-01-05",
+    "title": "AWS re:Invent 2025 - Regional NAT Gatewayによる高可用性の自動化とセキュリティの強化 (NET335) 参加レポート",
+    "url": "https://qiita.com/ec2_on_aws/items/0ab619c99142287190c7",
+    "tags": [
+      "AWS",
+      "reinvent",
+      "natgateway"
+    ]
+  },
+  {
+    "date": "2025-12-23",
+    "title": "AWS re:Invent 2025 - AgentCoreのランタイムセキュリティを支える仮想化アーキテクチャ (INV514) 参加レポート",
+    "url": "https://qiita.com/ec2_on_aws/items/489c72d39fac4ed96590",
+    "tags": [
+      "AWS",
+      "reinvent",
+      "AgentCore"
+    ]
+  },
+  {
+    "date": "2025-12-15",
+    "title": "Kiroのクレジット消費を最適化するKiro Powersを試してみた",
+    "url": "https://qiita.com/ec2_on_aws/items/a6d8af0d88507455a7c5",
+    "tags": [
+      "AWS",
+      "Kiro",
+      "kiropower"
+    ]
+  },
+  {
+    "date": "2025-12-07",
+    "title": "AWS re:Inventを120%楽しむためにやるべきこと",
+    "url": "https://qiita.com/ec2_on_aws/items/d9da658c29515b8b779c",
+    "tags": [
+      "AWS",
+      "reinvent"
+    ]
+  },
+  {
+    "date": "2025-12-01",
+    "title": "AWS re:Invent参戦のために初海外行ってみたら案の定だった件",
+    "url": "https://qiita.com/ec2_on_aws/items/900a2413f167a276dfcb",
+    "tags": [
+      "AWS",
+      "reinvent"
+    ]
+  },
+  {
+    "date": "2025-11-09",
+    "title": "Kiro VibeモードでTerraformのコーディング規約(Steering)を自動生成してみた",
+    "url": "https://qiita.com/ec2_on_aws/items/6342c8cac5b0df022d32",
+    "tags": [
+      "AWS",
+      "Terraform",
+      "Kiro"
+    ]
+  },
+  {
+    "date": "2025-10-31",
+    "title": "Amazon RDS開発環境を休日に停止する方法を比較してみる",
+    "url": "https://qiita.com/ec2_on_aws/items/c063d90aa7f477a3f96a",
+    "tags": [
+      "AWS",
+      "RDS",
+      "AuroraServerlessV2"
+    ]
+  },
+  {
+    "date": "2025-10-03",
+    "title": "AWS Certified CloudOps Engineer - Associate(SOA-C03)を受験開始日に受けてみた件",
+    "url": "https://qiita.com/ec2_on_aws/items/969840636ac8cdb0ae27",
+    "tags": [
+      "AWS",
+      "AWS認定試験"
+    ]
+  },
+  {
+    "date": "2025-09-29",
+    "title": "AWSのSLAについて覗いてみよう",
+    "url": "https://qiita.com/ec2_on_aws/items/a2aff997459aabc1b378",
+    "tags": [
+      "AWS",
+      "SLA"
+    ]
+  },
+  {
+    "date": "2025-08-16",
+    "title": "Kiro Pricing開始！Request種別の課金ルールとProプラン移行を実際に試してみた",
+    "url": "https://qiita.com/ec2_on_aws/items/fff8393b64db5157ee79",
+    "tags": [
+      "AWS",
+      "Kiro"
+    ]
+  },
+  {
+    "date": "2025-08-02",
+    "title": "【2025年8月】KiroのPricingがようやく公開されたので覗いてみよう",
+    "url": "https://qiita.com/ec2_on_aws/items/15ae64cb3984fdb631ea",
+    "tags": [
+      "AWS",
+      "Kiro"
+    ]
+  },
+  {
+    "date": "2025-07-21",
+    "title": "WindowsネイティブClaude CodeとKiroで作るRoute53+CloudFront+S3なデジタル名刺",
+    "url": "https://qiita.com/ec2_on_aws/items/85639d4afa98b0a0b8b3",
+    "tags": [
+      "AWS",
+      "NFCタグ",
+      "ClaudeCode",
+      "Kiro"
+    ]
+  },
+  {
+    "date": "2025-07-06",
+    "title": "AWS Summitの荷物、重すぎませんか？実体験から学ぶ最適な持ち物選び",
+    "url": "https://qiita.com/ec2_on_aws/items/bfd592646971d0bc48b6",
+    "tags": [
+      "AWS",
+      "tips"
+    ]
+  },
+  {
+    "date": "2025-07-03",
+    "title": "AWS Organizations管理者のためのAmazon Q Developer Pro導入手順と注意点",
+    "url": "https://qiita.com/ec2_on_aws/items/990373d2d2880d67f11a",
+    "tags": [
+      "AWS",
+      "IdentityCenter",
+      "Organizations",
+      "qdeveloper"
+    ]
+  },
+  {
+    "date": "2025-06-29",
+    "title": "AWS Summit Japan 2025で学んだこと～GameDayを添えて～",
+    "url": "https://qiita.com/ec2_on_aws/items/970286ac1dfd87bcc91d",
+    "tags": [
+      "AWS"
+    ]
+  },
+  {
+    "date": "2025-06-22",
+    "title": "1PasswordでAWS MFAコードを自動入力！AWSume + 1Password CLIでAWS認証をワンライナー化する手順",
+    "url": "https://qiita.com/ec2_on_aws/items/1daa59bff04b8c12f2b6",
+    "tags": [
+      "1Password",
+      "AWS",
+      "awsume"
+    ]
+  },
+  {
+    "date": "2025-06-20",
+    "title": "Terraform Associate を受験したら受験前が修羅場過ぎた件",
+    "url": "https://qiita.com/ec2_on_aws/items/51761c24f2c3e87e36c4",
+    "tags": [
+      "Hashicorp",
+      "Terraform",
+      "資格試験"
+    ]
+  },
+  {
+    "date": "2025-06-01",
+    "title": "Amazon Q CLIを用いたゲーム作成",
+    "url": "https://qiita.com/ec2_on_aws/items/5762c1702ff9e73b591e",
+    "tags": [
+      "AWS",
+      "AmazonQ",
+      "AmazonQCLI"
+    ]
+  },
+  {
+    "date": "2025-05-22",
+    "title": "Windowユーザーよ立ち上がれ！！GitHub Copilot × AWS MCP Serverが使えるぞ！！",
+    "url": "https://qiita.com/ec2_on_aws/items/e4300cf5d94da355ffa1",
+    "tags": [
+      "Windows",
+      "AWS",
+      "MCP"
+    ]
+  },
+  {
+    "date": "2025-05-07",
+    "title": "AWSCC providerの実態に迫る～どれだけAWS providerより早くリリースされるのか～",
+    "url": "https://qiita.com/ec2_on_aws/items/bba6b5bfa168132e3a27",
+    "tags": [
+      "AWS",
+      "Terraform",
+      "awscc"
+    ]
+  },
+  {
+    "date": "2025-05-01",
+    "title": "CloudWatch Agent(1.300055.0b1095)のウィザード項目を確認してみる",
+    "url": "https://qiita.com/ec2_on_aws/items/bfe1a8df32b1a22a1abf",
+    "tags": [
+      "AWS",
+      "CloudWatch",
+      "CloudWatch-Agent"
+    ]
+  },
+  {
+    "date": "2025-05-01",
+    "title": "HashiCorp社によるAWS providerとAWSCC providerの解説記事を翻訳&解説",
+    "url": "https://qiita.com/ec2_on_aws/items/5c035e4f2f18252bec47",
+    "tags": [
+      "AWS",
+      "Terraform",
+      "awscc"
+    ]
+  },
+  {
+    "date": "2025-04-29",
+    "title": "EKS Workshop(Introduction)をやってみる",
+    "url": "https://qiita.com/ec2_on_aws/items/3966da7d4c1636149cd7",
+    "tags": [
+      "AWS",
+      "workshop",
+      "eks"
+    ]
+  },
+  {
+    "date": "2025-04-26",
+    "title": "Terraform AWS providerの補完に！AWS Cloud Control providerの概要と使い方",
+    "url": "https://qiita.com/ec2_on_aws/items/fd90ce364e87a132a9a8",
+    "tags": [
+      "AWS",
+      "Terraform",
+      "awscc"
+    ]
+  },
+  {
+    "date": "2025-04-22",
+    "title": "実務で使えるKubernetes：学習リソース厳選リスト",
+    "url": "https://qiita.com/ec2_on_aws/items/e885742bad5aee8b3d98",
+    "tags": [
+      "kubernetes",
+      "eks"
+    ]
+  },
+  {
+    "date": "2025-04-14",
+    "title": "【勉強会体験録】AWS Application Networking Roadshow Japan 2025(2025.4.11)",
+    "url": "https://qiita.com/ec2_on_aws/items/b9fe1dfa52d88f3b1e7e",
+    "tags": [
+      "AWS",
+      "lattice"
+    ]
+  },
+  {
+    "date": "2025-03-23",
+    "title": "Terraformの便利ツールを使ってみよう(第二回)〜Infracost編〜",
+    "url": "https://qiita.com/ec2_on_aws/items/855c0c700c2e7a796f8b",
+    "tags": [
+      "AWS",
+      "Terraform",
+      "Infracost"
+    ]
+  },
+  {
+    "date": "2025-03-22",
+    "title": "インターネット接続なしでTerraformを動かす実践テクニック 〜 プライベート環境のIaC環境構築 〜",
+    "url": "https://qiita.com/ec2_on_aws/items/f20d9c79e0da8e430e41",
+    "tags": [
+      "vSphere",
+      "Terraform"
+    ]
+  },
+  {
+    "date": "2025-03-15",
+    "title": "DynamoDBさようなら、S3だけでTerraformのステートロックが完結する時代の到来へ",
+    "url": "https://qiita.com/ec2_on_aws/items/3925fe5f1982ed99edbf",
+    "tags": [
+      "AWS",
+      "Terraform"
+    ]
+  },
+  {
+    "date": "2025-03-02",
+    "title": "GameDay at JAWS DAYS 2025に参戦！！",
+    "url": "https://qiita.com/ec2_on_aws/items/fd2a6b0d877d64e588fe",
+    "tags": [
+      "AWS",
+      "JawsDays",
+      "JAWS-UG",
+      "gameday"
+    ]
+  },
+  {
+    "date": "2025-02-11",
+    "title": "Terraformの便利ツールを使ってみよう(第一回)〜Pike編〜",
+    "url": "https://qiita.com/ec2_on_aws/items/45eb4d06e2642158c776",
+    "tags": [
+      "AWS",
+      "Pike",
+      "Terraform"
+    ]
+  },
+  {
+    "date": "2025-01-11",
+    "title": "Terraform Registry と仲良くなって、AWSリソースを作成しよう",
+    "url": "https://qiita.com/ec2_on_aws/items/9d7ac067b652cfaa28c9",
+    "tags": [
+      "AWS",
+      "Terraform"
+    ]
+  },
+  {
+    "date": "2025-01-03",
+    "title": "VPC Endpoint共有できるってマジ！？！？",
+    "url": "https://qiita.com/ec2_on_aws/items/9f9a3db44021d6883982",
+    "tags": [
+      "AWS",
+      "vpc",
+      "vpcendpoint"
+    ]
+  },
+  {
+    "date": "2025-01-03",
+    "title": "AWS/Azure知見者による、OCIはじめました",
+    "url": "https://qiita.com/ec2_on_aws/items/d31e857fda9849e65d38",
+    "tags": [
+      "AWS",
+      "oci"
+    ]
+  },
+  {
+    "date": "2024-12-29",
+    "title": "AWS 新資格 Machine Learning Engineer - Associate(MLA-C01)合格体験記",
+    "url": "https://qiita.com/ec2_on_aws/items/cc4e245bf47a0d4d803b",
+    "tags": [
+      "AWS",
+      "AWS認定試験",
+      "MLA"
+    ]
+  },
+  {
+    "date": "2024-11-03",
+    "title": "コンテナ環境でAWS CLIを使用してIAM権限を確認する方法",
+    "url": "https://qiita.com/ec2_on_aws/items/6ad71828968438b90aff",
+    "tags": [
+      "AWS",
+      "aws-cli",
+      "container"
+    ]
+  }
+]
