@@ -45,9 +45,9 @@ EKSの運用、CloudWatchの監視設計、DevOpsツールをよく触ってい�
 <!-- articles:start -->
 - 2026-12-06 [Rokid Glasses×AWS re:Invent 2026の使い心地はいかに...](https://qiita.com/ec2_on_aws/items/141a7b5fdf496315d57b)
 - 2026-11-30 [AWS re:Invent参戦のために海外行ってみたら今年は思ったほどではなかった件](https://qiita.com/ec2_on_aws/items/15802ec8383398cf58e1)
-- 2026-10-31 [Security AgentのPRレビューを使い倒したら月250回で止まったので、有料版の費用も試算してみた](https://qiita.com/ec2_on_aws/items/73f1c70739e03aca2ff9)
+- 2026-10-26 [Security AgentのPRレビューを使い倒したら月250回で止まったので、有料版の費用も試算してみた](https://qiita.com/ec2_on_aws/items/73f1c70739e03aca2ff9)
 - 2026-09-06 [いざAWS re:Inventへ！！！実体験から学ぶ最適な持ち物選び](https://qiita.com/ec2_on_aws/items/8d863c441b396592f5d8)
-- 2026-07-25 [Rokid Glassesに自作アプリを実機投入してみたら開発用ケーブルは要らなかった件](https://qiita.com/ec2_on_aws/items/ba166c19ef07b25f25f6)
+- 2026-07-26 [Rokid Glassesに自作アプリを実機投入してみたら開発用ケーブルは要らなかった件](https://qiita.com/ec2_on_aws/items/ba166c19ef07b25f25f6)
 <!-- articles:end -->
 
 <!-- articles-link:start -->
